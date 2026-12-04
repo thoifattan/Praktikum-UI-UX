@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Penilaian Mahasiswa</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 460px; margin: 40px auto; padding: 0 16px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input { width: 100%; padding: 8px; box-sizing: border-box; margin-top: 4px; }
+    button { margin-top: 16px; padding: 10px 16px; cursor: pointer; }
+    #hasil { margin-top: 20px; font-weight: bold; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    li button { margin: 0 0 0 8px; padding: 2px 8px; }
+  </style>
+</head>
+<body>
+  <h2>Form Penilaian Mahasiswa</h2>
+
+  <form id="formNilai">
+    <label for="nama">Nama Mahasiswa</label>
+    <input id="nama" type="text" placeholder="Masukkan nama">
+
+    <label for="nilai">Nilai (0-100)</label>
+    <input id="nilai" type="number" placeholder="Masukkan nilai">
+
+    <button id="btnProses" type="button">Proses Nilai</button>
+  </form>
+
+  <p id="hasil"></p>
+
+  <h3>Riwayat Penilaian</h3>
+  <ul id="daftar"></ul>
+
+  <script src="/Praktikum7/js/LatihanMandiri.js"></script>
+</body>
+</html>
+
+
+
